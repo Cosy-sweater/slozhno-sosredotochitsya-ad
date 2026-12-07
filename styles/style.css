@@ -18,13 +18,40 @@ button {
   background-color: var(--background-color);
 }
 
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before {
+  position: absolute;
+  content: "";
+  inset-inline-end: 10px;
+  inset-block-start: 10px;
+  inline-size: 25px;
+  block-size: 25px;
+  border-block-start: 1px solid var(--color-raspberry);
+  border-inline-end: 1px solid var(--color-raspberry);
+}
+
+.decorated-zone::after {
+  position: absolute;
+  content: "";
+  inset-inline-start: 10px;
+  inset-block-end: 10px;
+  inline-size: 25px;
+  block-size: 25px;
+  border-inline-start: 1px solid var(--color-raspberry);
+  border-block-end: 1px solid var(--color-raspberry);
+}
 
 .header {
-  height: 668px;
+  block-size: 100vh;
+  max-width: 100vw;
   display: grid;
   padding: 10px;
+  padding-top: 75px;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: min-content 1fr min-content 1fr;
+  grid-template-rows: 1fr min-content 1fr;
   background-image: url("../images/cover-image-dark.png");
   background-size: cover;
   background-repeat: no-repeat;
@@ -33,12 +60,12 @@ button {
 
 .header__theme-menu {
   grid-column: 2;
-  grid-row: 2;
+  grid-row: 1;
 }
 
 .title {
   grid-column: 1 / 3;
-  grid-row: 3;
+  grid-row: 2;
   font-size: 116px;
   color: var(--color-purple);
   text-shadow: 4px 4px var(--color-raspberry);
@@ -58,12 +85,12 @@ button {
   background-color: var(--color-raspberry);
   font-weight: 700;
   margin-top: 1em;
-  margin-bottom: 0.5em;
+  line-height: 23.4px;
 }
 
 .header-subtitle {
   grid-column: 1 / -1;
-  grid-row: 4;
+  grid-row: 3;
 }
 
 .header__theme-menu-list {
@@ -78,7 +105,7 @@ button {
 }
 
 .rec-lamp {
-  grid-row: 1;
+  position: absolute;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -87,6 +114,8 @@ button {
   grid-column: 2;
   justify-self: right;
   margin-right: 10px;
+  top: 10px;
+  right: 10px;
 }
 
 .rec-circle {
@@ -98,6 +127,12 @@ button {
   box-shadow: 0 0 4px 2px var(--color-raspberry);
 }
 
+.article-container {
+  display: grid;
+  gap: 0.8em;
+  padding: 5px 10px;
+}
+
 .article-header {
   color: var(--color-raspberry);
   margin-top: 2em;
@@ -107,12 +142,14 @@ button {
 .article-text {
   color: var(--color-pinky);
   line-height: 23.4px;
+  margin-top: 0.3em;
+  margin-bottom: 0.1em;
 }
 
-.article-container {
-  display: grid;
-  gap: 1.6em;
-  padding: 10px;
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
 .picture-board {
@@ -125,3 +162,4 @@ button {
   max-width: 100%;
   height: auto;
 }
+
