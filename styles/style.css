@@ -5,6 +5,7 @@
   font-size: 18px;
   line-height: 1.3;
   background-color: var(--background-color);
+  background-attachment: fixed;
 }
 
 .header {
@@ -269,8 +270,7 @@ footer {
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
-  .article-paragraphs__first > .article-header
-   {
+  .article-paragraphs__first > .article-header {
     grid-column: 1;
     grid-row: 1;
   }
