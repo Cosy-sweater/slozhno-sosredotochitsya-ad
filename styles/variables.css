@@ -3,6 +3,7 @@
   --color-raspberry: #FF0070;
   --color-purple: #DB00FF;
   --color-pinky: #F1B2CE;
+  --subtitle-color: #000028;
 }
 
 @media (prefers-color-scheme: light) {
